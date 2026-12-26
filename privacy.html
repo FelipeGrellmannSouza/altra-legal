@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for ALTRA (Analysis · Load · Training · Recovery · Adaptation), a personal sports-science training load analytics application." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — ALTRA</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0c0f14;
+      --surface: #141923;
+      --border: #252f42;
+      --text: #eef2f7;
+      --text-muted: #9aa7bd;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+      --accent-border: rgba(249, 115, 22, 0.35);
+      --notice-bg: rgba(56, 189, 248, 0.08);
+      --notice-border: rgba(56, 189, 248, 0.32);
+      --max-w: 840px;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --accent: #ea580c;
+        --accent-soft: rgba(234, 88, 12, 0.08);
+        --accent-border: rgba(234, 88, 12, 0.28);
+        --notice-bg: rgba(14, 165, 233, 0.07);
+        --notice-border: rgba(14, 165, 233, 0.3);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header.topbar {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1.05rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0;
+    }
+
+    nav.nav-links {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    nav.nav-links a {
+      color: var(--text-muted);
+    }
+
+    nav.nav-links a:hover,
+    nav.nav-links a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav.nav-links a[aria-current="page"] {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 4rem;
+    }
+
+    .doc-header {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.85rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-top: 0.75rem;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .toc-title {
+      margin: 0 0 0.65rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.35rem 1.25rem;
+      font-size: 0.93rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      padding-top: 0.5rem;
+    }
+
+    h3 {
+      margin: 1.25rem 0 0.5rem;
+      font-size: 1.04rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 0.95rem;
+      color: var(--text-muted);
+    }
+
+    ul, ol {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .callout {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.35rem;
+      margin: 1.25rem 0;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .scope-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.15rem 0 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      font-size: 0.93rem;
+    }
+
+    .scope-table th,
+    .scope-table td {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .scope-table th {
+      color: var(--text);
+      font-weight: 600;
+      background: rgba(148, 163, 184, 0.08);
+    }
+
+    .scope-table td {
+      color: var(--text-muted);
+    }
+
+    .scope-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    @media (max-width: 600px) {
+      .scope-table thead {
+        display: none;
+      }
+      .scope-table,
+      .scope-table tbody,
+      .scope-table tr,
+      .scope-table td {
+        display: block;
+        width: 100%;
+      }
+      .scope-table tr {
+        border-bottom: 1px solid var(--border);
+        padding: 0.65rem 0;
+      }
+      .scope-table tr:last-child {
+        border-bottom: none;
+      }
+      .scope-table td {
+        border-bottom: none;
+        padding: 0.3rem 1rem;
+      }
+      .scope-table td::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+        color: var(--text);
+      }
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.87rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .disclaimer {
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ALTRA</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-header">
+      <span class="badge">Privacy Policy</span>
+      <h1>ALTRA Privacy Policy</h1>
+      <div class="meta">
+        <span><strong>Application:</strong> ALTRA (Analysis · Load · Training · Recovery · Adaptation)</span>
+        <span><strong>Effective Date:</strong> December 26, 2026</span>
+        <span><strong>Operator:</strong> Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</span>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+        <li><a href="#scope-purpose">Scope &amp; Purpose</a></li>
+        <li><a href="#data-accessed">Exact Data Accessed &amp; Authorized Scopes</a></li>
+        <li><a href="#how-used">How Your Data Is Used</a></li>
+        <li><a href="#storage-retention">Data Storage, Security &amp; Retention</a></li>
+        <li><a href="#third-party">Third-Party Fitness Platforms</a></li>
+        <li><a href="#rights-deletion">User Rights, Revocation &amp; Deletion</a></li>
+        <li><a href="#children">Children&rsquo;s Privacy</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact &amp; Deletion Requests</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope-purpose">
+      <h2>1. Scope &amp; Purpose</h2>
+      <p>
+        This Privacy Policy explains how <strong>ALTRA</strong> (<em>Analysis · Load · Training · Recovery · Adaptation</em>)
+        accesses, processes, stores, retains, and deletes personal fitness data when you authorize connections to
+        connected third-party fitness platforms (such as Strava and Health Service Kit APIs).
+      </p>
+      <p>
+        ALTRA is a personal, non-commercial sports-science analytics web application created by Felipe Grellmann
+        for individual self-analysis. Its sole purpose is to allow an authenticated user to:
+      </p>
+      <ul>
+        <li>Review their personal workout and activity history in one consolidated dashboard;</li>
+        <li>Compute deterministic sports-science workload and training-readiness indicators, including Banister Training Impulse (TRIMP), Chronic Training Load (CTL), Acute Training Load (ATL), Training Stress Balance (TSB), and Acute:Chronic Workload Ratio (ACWR);</li>
+        <li>Deduplicate overlapping workout entries synchronized across multiple fitness platforms; and</li>
+        <li>Create and manage structured personal workout plans and training schedules.</li>
+      </ul>
+    </section>
+
+    <section id="data-accessed">
+      <h2>2. Exact Data Accessed &amp; Authorized Scopes</h2>
+      <p>
+        ALTRA adheres strictly to data minimization and requests OAuth 2.0 access only to the
+        <strong>five (5) authorized fitness scopes</strong> required to deliver the features described above:
+      </p>
+
+      <table class="scope-table">
+        <thead>
+          <tr>
+            <th>Authorized Scope</th>
+            <th>Access Type</th>
+            <th>Purpose in ALTRA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Authorized Scope"><strong>1. Workout &amp; Activity Records</strong></td>
+            <td data-label="Access Type">Read</td>
+            <td data-label="Purpose in ALTRA">Import exercise sessions, sport type, timestamps, duration, and activity summaries for training history review and cross-platform deduplication.</td>
+          </tr>
+          <tr>
+            <td data-label="Authorized Scope"><strong>2. Distance, Elevation &amp; Altitude</strong></td>
+            <td data-label="Access Type">Read</td>
+            <td data-label="Purpose in ALTRA">Analyze workout distance, pace/speed context, elevation gain/loss, and altitude profiles for endurance load tracking.</td>
+          </tr>
+          <tr>
+            <td data-label="Authorized Scope"><strong>3. Calories</strong></td>
+            <td data-label="Access Type">Read</td>
+            <td data-label="Purpose in ALTRA">Display active and total energy expenditure associated with workouts and daily training volume summaries.</td>
+          </tr>
+          <tr>
+            <td data-label="Authorized Scope"><strong>4. Historical Activity Data (Up to 1 Year)</strong></td>
+            <td data-label="Access Type">Read</td>
+            <td data-label="Purpose in ALTRA">Synchronize up to one (1) year of prior workout records so long-term workload models (such as 42-day CTL, 7-day ATL, TSB, and ACWR) have an accurate baseline.</td>
+          </tr>
+          <tr>
+            <td data-label="Authorized Scope"><strong>5. Personal Structured Training Schedules &amp; Plans</strong></td>
+            <td data-label="Access Type">Write</td>
+            <td data-label="Purpose in ALTRA">Create, update, or sync structured personal workout plans and training schedules explicitly authored and triggered by the user.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Strict Non-Medical &amp; Non-Clinical Boundary:</strong> ALTRA performs <strong>NO medical diagnosis</strong>,
+          clinical screening, disease detection, or medical treatment assessment. ALTRA does <strong>NOT</strong> collect,
+          request, process, infer, or share sensitive clinical or medical data (such as electronic health records,
+          clinical diagnoses, prescriptions, or laboratory test results). ALTRA also does not access unrelated device
+          data such as contacts, messages, financial records, or advertising identifiers.
+        </p>
+      </div>
+    </section>
+
+    <section id="how-used">
+      <h2>3. How Your Data Is Used</h2>
+      <p>Authorized fitness data is processed exclusively to:</p>
+      <ul>
+        <li>Display your personal workout logs, volume trends, and deterministic sports-science metrics (TRIMP, CTL, ATL, TSB, ACWR);</li>
+        <li>Identify and deduplicate matching workouts recorded simultaneously across connected platforms;</li>
+        <li>Write structured personal workout schedules that you explicitly create and choose to sync; and</li>
+        <li>Maintain OAuth 2.0 session continuity (via access and refresh tokens) strictly while your connection remains active.</li>
+      </ul>
+      <p>
+        Your data is <strong>never</strong> used for advertising, behavioral tracking, marketing outreach,
+        insurance or credit evaluation, commercial profiling, or resale.
+      </p>
+    </section>
+
+    <section id="storage-retention">
+      <h2>4. Data Storage, Security &amp; Retention</h2>
+      <h3>4.1 Private Self-Hosted Database Storage</h3>
+      <p>
+        All synchronized activity records, computed metrics, and OAuth tokens are stored locally in the user&rsquo;s
+        <strong>private, self-hosted PostgreSQL database</strong> under the user&rsquo;s direct control. ALTRA does
+        not transmit your fitness data to any centralized multi-tenant commercial server operated by the developer.
+      </p>
+
+      <h3>4.2 Zero Sale, Zero Advertising &amp; AI/ML Guardrails</h3>
+      <ul>
+        <li><strong>Never Sold or Shared with Advertisers:</strong> ALTRA never sells, rents, licenses, or shares your fitness data with advertisers, data brokers, or third-party marketing platforms.</li>
+        <li><strong>No Unauthorized AI/ML Training Pipelines:</strong> All baseline metrics and workload analytics are executed by a 100% deterministic sports-science engine. Your synchronized data is <strong>never</strong> automatically transmitted to third-party AI or machine-learning training pipelines or background LLM services. Any optional AI-assisted summary capability is disabled by default, requires explicit on-demand opt-in initiation by the user with the user&rsquo;s own configured credentials, and is never submitted by ALTRA to train external models.</li>
+      </ul>
+
+      <h3>4.3 Retention &amp; 7-Day Raw Cache TTL</h3>
+      <ul>
+        <li><strong>7-Day Raw Cache TTL Policy:</strong> Temporary raw payload caches retrieved from connected third-party fitness platforms are subject to a strict <strong>7-day Time-To-Live (TTL)</strong> retention window and are automatically expired, purged, or refreshed accordingly.</li>
+        <li><strong>Active User Control:</strong> Structured training summaries stored in your private PostgreSQL instance remain only for as long as you maintain your connected account and local database, and are promptly deleted upon revocation or deletion request.</li>
+      </ul>
+
+      <h3>4.4 Technical Security Measures</h3>
+      <ul>
+        <li>All external API and OAuth communications occur exclusively over encrypted HTTPS/TLS connections;</li>
+        <li>All database queries use parameterized SQL statements to prevent injection attacks;</li>
+        <li>OAuth access and refresh tokens are isolated server-side and are never exposed in client-facing HTTP responses, browser storage, or application logs; and</li>
+        <li>No third-party tracking scripts, advertising cookies, or analytics beacons are embedded in ALTRA or these legal pages.</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>5. Third-Party Fitness Platforms</h2>
+      <p>
+        ALTRA connects to connected third-party fitness platforms (such as Strava and Health Service Kit APIs) solely
+        through official OAuth 2.0 user authorization flows. Any personal data stored on or processed by those
+        third-party platforms is governed by their respective privacy policies and terms of service.
+      </p>
+      <p>
+        ALTRA is an independent personal application and is not affiliated with, endorsed by, certified by, or
+        sponsored by any connected third-party platform.
+      </p>
+    </section>
+
+    <section id="rights-deletion">
+      <h2>6. User Rights, Revocation &amp; Deletion</h2>
+      <p>You retain full ownership and control over your fitness data at all times:</p>
+      <ul>
+        <li><strong>Revoke OAuth Authorization Anytime:</strong> You may revoke ALTRA&rsquo;s access at any time directly through the account security, connected apps, or privacy management settings of your connected third-party fitness platform (or from within ALTRA&rsquo;s integration settings).</li>
+        <li><strong>Prompt Deletion Upon Revocation:</strong> Upon OAuth authorization revocation, receipt of a provider deauthorization webhook/notification, or a direct user deletion action, ALTRA promptly stops all data synchronization and <strong>permanently deletes all associated OAuth tokens, raw cached payloads, and synchronized activity records</strong> for that connected provider from the PostgreSQL database.</li>
+        <li><strong>Direct Self-Hosted Access, Export &amp; Erasure:</strong> Because ALTRA runs on your private self-hosted database, you may inspect, export, modify, or erase all stored records directly at any time.</li>
+        <li><strong>Assisted Deletion Requests:</strong> If you require assistance confirming data deletion or disconnecting an integration, you may submit a request through the contact channel listed in Section 9, and it will be addressed promptly.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>
+        ALTRA is designed for personal adult athletic training analysis and is not intended for children under the age
+        of 16 (or the minimum age of digital consent in the applicable jurisdiction). ALTRA does not knowingly collect
+        or process data from minors.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect functional adjustments, security improvements,
+        or compliance updates with connected fitness platforms. Any changes will be posted on this page with an
+        updated Effective Date. Material changes affecting accessed data scopes will require renewed explicit OAuth
+        consent where applicable.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>9. Contact &amp; Deletion Requests</h2>
+      <p>
+        If you have questions about this Privacy Policy, data governance, OAuth permissions, or data deletion
+        procedures, please contact the developer:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</li>
+        <li><strong>Privacy Inquiries &amp; Deletion Requests:</strong> Open an issue at <a href="https://github.com/FelipeGrellmannSouza/altra-legal/issues">github.com/FelipeGrellmannSouza/altra-legal/issues</a></li>
+        <li><strong>Related Document:</strong> <a href="./terms.html">ALTRA Terms of Use (User Agreement)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <span>&copy; 2026 Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</span>
+        <span>Effective Date: December 26, 2026</span>
+        <span><a href="./index.html">Overview</a> &middot; <a href="./terms.html">Terms of Use</a></span>
+      </div>
+      <p class="disclaimer">
+        All third-party platform names, APIs, and trademarks referenced herein belong to their respective owners.
+        ALTRA is an independent personal application and is not affiliated with, endorsed by, or sponsored by any
+        connected third-party fitness platform.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

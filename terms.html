@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="User Agreement and Terms of Use for ALTRA (Analysis · Load · Training · Recovery · Adaptation), a personal sports-science training load analytics application." />
+  <meta name="robots" content="index, follow" />
+  <title>Terms of Use (User Agreement) — ALTRA</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0c0f14;
+      --surface: #141923;
+      --border: #252f42;
+      --text: #eef2f7;
+      --text-muted: #9aa7bd;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+      --accent-border: rgba(249, 115, 22, 0.35);
+      --warn-bg: rgba(249, 115, 22, 0.1);
+      --warn-border: rgba(249, 115, 22, 0.42);
+      --max-w: 840px;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --accent: #ea580c;
+        --accent-soft: rgba(234, 88, 12, 0.08);
+        --accent-border: rgba(234, 88, 12, 0.28);
+        --warn-bg: rgba(234, 88, 12, 0.07);
+        --warn-border: rgba(234, 88, 12, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header.topbar {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1.05rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0;
+    }
+
+    nav.nav-links {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    nav.nav-links a {
+      color: var(--text-muted);
+    }
+
+    nav.nav-links a:hover,
+    nav.nav-links a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav.nav-links a[aria-current="page"] {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 4rem;
+    }
+
+    .doc-header {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.85rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-top: 0.75rem;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .toc-title {
+      margin: 0 0 0.65rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.35rem 1.25rem;
+      font-size: 0.93rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      padding-top: 0.5rem;
+    }
+
+    p {
+      margin: 0 0 0.95rem;
+      color: var(--text-muted);
+    }
+
+    ul, ol {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .warning-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.4rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .warning-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.87rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .disclaimer {
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ALTRA</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html" aria-current="page">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-header">
+      <span class="badge">User Agreement</span>
+      <h1>ALTRA Terms of Use (User Agreement)</h1>
+      <div class="meta">
+        <span><strong>Application:</strong> ALTRA (Analysis · Load · Training · Recovery · Adaptation)</span>
+        <span><strong>Effective Date:</strong> December 26, 2026</span>
+        <span><strong>Operator:</strong> Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</span>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+        <li><a href="#acceptance">Acceptance &amp; Personal Non-Commercial Use</a></li>
+        <li><a href="#service-description">Description of Service</a></li>
+        <li><a href="#not-medical-advice">Not Medical Advice Disclaimer</a></li>
+        <li><a href="#third-party-oauth">Third-Party Integrations &amp; OAuth Consent</a></li>
+        <li><a href="#user-responsibilities">User Responsibilities &amp; Acceptable Use</a></li>
+        <li><a href="#intellectual-property">Intellectual Property &amp; Trademarks</a></li>
+        <li><a href="#liability">Disclaimer of Warranties &amp; Limitation of Liability</a></li>
+        <li><a href="#termination">Termination &amp; Disconnection</a></li>
+        <li><a href="#changes">Changes to These Terms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="acceptance">
+      <h2>1. Acceptance of Terms &amp; Personal Non-Commercial Use</h2>
+      <p>
+        By accessing, self-hosting, or using <strong>ALTRA</strong> (<em>Analysis · Load · Training · Recovery · Adaptation</em>),
+        or by authorizing a connection between ALTRA and any third-party fitness platform, you agree to be bound by
+        this User Agreement (&ldquo;Terms of Use&rdquo;) and the <a href="./privacy.html">ALTRA Privacy Policy</a>.
+        If you do not agree to these Terms, you must not use ALTRA or authorize any data integration.
+      </p>
+      <p>
+        ALTRA is intended strictly for <strong>personal, non-commercial use</strong> by an individual reviewing their
+        own athletic training data. You agree not to resell, sublicense, operate ALTRA as a commercial multi-tenant
+        service, or collect or process fitness data belonging to unauthorized third parties.
+      </p>
+    </section>
+
+    <section id="service-description">
+      <h2>2. Description of Service</h2>
+      <p>
+        ALTRA is a personal sports-science training analytics web application that performs deterministic analysis of
+        user-authorized workout records and supports optional personal workout planning. Core capabilities include:
+      </p>
+      <ul>
+        <li>Consolidating personal activity records synchronized from connected third-party fitness platforms (such as Strava and Health Service Kit APIs);</li>
+        <li>Calculating deterministic workload and training-readiness indicators (such as Banister TRIMP, CTL, ATL, TSB, and ACWR);</li>
+        <li>Deduplicating overlapping workout entries recorded across multiple platforms; and</li>
+        <li>Optionally creating, organizing, and synchronizing structured personal workout plans and training schedules explicitly initiated by the user.</li>
+      </ul>
+    </section>
+
+    <section id="not-medical-advice">
+      <h2>3. Not Medical Advice Disclaimer</h2>
+      <div class="warning-box">
+        <p>
+          <strong>IMPORTANT — FITNESS INFORMATIONAL USE ONLY:</strong> ALTRA is strictly a general sports and fitness
+          analytics tool for personal informational purposes. ALTRA is <strong>NOT a medical device</strong>, is
+          <strong>NOT a medical or clinical diagnostic tool</strong>, and does <strong>NOT</strong> provide medical
+          advice, clinical assessment, diagnosis, treatment, or prevention of any illness, injury, or physical condition.
+        </p>
+      </div>
+      <p>
+        Training load metrics, recovery indicators, calorie summaries, and structured workout schedules displayed in
+        ALTRA are mathematical estimates derived from consumer activity data and may be incomplete or inaccurate due
+        to sensor variance, missing records, or external platform limitations.
+      </p>
+      <p>
+        You assume full responsibility for your physical activity, training decisions, and personal safety. Always
+        consult a qualified physician or licensed healthcare professional before beginning, altering, or intensifying
+        any exercise regimen—or immediately if you experience pain, dizziness, shortness of breath, irregular heart
+        symptoms, or any medical concern. Never disregard or delay professional medical advice because of metrics or
+        schedules generated by ALTRA.
+      </p>
+    </section>
+
+    <section id="third-party-oauth">
+      <h2>4. Third-Party Integrations &amp; OAuth Consent</h2>
+      <p>
+        Interoperability with connected third-party fitness platforms (such as Strava and Health Service Kit APIs)
+        requires your explicit OAuth 2.0 authorization. ALTRA requests only the specific scopes necessary for workout
+        records, distance/elevation/altitude, calories, up to one (1) year of historical activity data, and writing
+        personal structured workout plans.
+      </p>
+      <ul>
+        <li><strong>Revocation at Any Time:</strong> You may disconnect any integration or revoke OAuth authorization at any time through your connected platform&rsquo;s account settings or within ALTRA. Upon revocation, ALTRA halts synchronization and promptly deletes associated tokens and synced records in accordance with the <a href="./privacy.html#rights-deletion">Privacy Policy</a>.</li>
+        <li><strong>Third-Party Terms:</strong> Your use of any connected third-party platform remains subject to that platform&rsquo;s own terms of service, developer policies, and privacy policies.</li>
+        <li><strong>External Availability:</strong> ALTRA is not responsible for service interruptions, API rate limits, schema changes, or data discrepancies originating from third-party fitness platforms.</li>
+      </ul>
+    </section>
+
+    <section id="user-responsibilities">
+      <h2>5. User Responsibilities &amp; Acceptable Use</h2>
+      <p>When operating or using ALTRA, you agree that you will:</p>
+      <ul>
+        <li>Connect only fitness accounts that you legally own and are authorized to access;</li>
+        <li>Maintain appropriate security controls for your private self-hosted environment, PostgreSQL database, and API credentials;</li>
+        <li>Comply with all applicable local data-protection laws and third-party API usage terms; and</li>
+        <li>Refrain from abusing external APIs, circumventing rate limits or access controls, or attempting to use ALTRA for unlawful, deceptive, or unauthorized data harvesting.</li>
+      </ul>
+    </section>
+
+    <section id="intellectual-property">
+      <h2>6. Intellectual Property &amp; Third-Party Trademarks</h2>
+      <p>
+        The ALTRA name, legal documentation, and original application components are owned by the developer,
+        Felipe Grellmann, subject to any applicable open-source licenses of underlying dependencies. You retain full
+        ownership of your personal fitness data and personal workout schedules.
+      </p>
+      <p>
+        All third-party product names, APIs, service names, and trademarks mentioned in connection with interoperable
+        platforms are the exclusive property of their respective owners. ALTRA claims no trademark rights over,
+        affiliation with, sponsorship by, or official endorsement from any third-party fitness platform.
+      </p>
+    </section>
+
+    <section id="liability">
+      <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        ALTRA is provided on an <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong>
+        basis, without warranties of any kind, whether express, implied, or statutory—including, without limitation,
+        implied warranties of merchantability, fitness for a particular purpose, accuracy, reliability, or
+        non-infringement.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, Felipe Grellmann shall not be liable for any direct,
+        indirect, incidental, special, consequential, punitive, or personal injury damages—or any loss of data or
+        training interruption—arising out of or relating to your use of, or inability to use, ALTRA, your reliance on
+        any computed metric or workout plan, or any third-party API outage or change.
+      </p>
+    </section>
+
+    <section id="termination">
+      <h2>8. Termination &amp; Disconnection</h2>
+      <p>
+        You may discontinue your use of ALTRA at any time by revoking OAuth authorization on your connected
+        third-party fitness platforms and removing your self-hosted ALTRA instance and database. Provisions of these
+        Terms that by their nature should survive termination (including the Medical Disclaimer, Intellectual
+        Property, and Limitation of Liability) shall remain in effect.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>9. Changes to These Terms</h2>
+      <p>
+        These Terms of Use may be revised periodically to reflect operational, legal, or third-party platform
+        compliance updates. Updated terms become effective upon posting on this page with a revised Effective Date.
+        Your continued use of ALTRA after an update constitutes acceptance of the revised Terms.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>10. Contact</h2>
+      <p>
+        For questions regarding these Terms of Use, compliance inquiries, or support related to ALTRA&rsquo;s legal
+        documentation, please contact the developer:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</li>
+        <li><strong>Contact &amp; Inquiries:</strong> Open an issue at <a href="https://github.com/FelipeGrellmannSouza/altra-legal/issues">github.com/FelipeGrellmannSouza/altra-legal/issues</a></li>
+        <li><strong>Related Document:</strong> <a href="./privacy.html">ALTRA Privacy Policy</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <span>&copy; 2026 Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</span>
+        <span>Effective Date: December 26, 2026</span>
+        <span><a href="./index.html">Overview</a> &middot; <a href="./privacy.html">Privacy Policy</a></span>
+      </div>
+      <p class="disclaimer">
+        All third-party platform names, APIs, and trademarks referenced herein belong to their respective owners.
+        ALTRA is an independent personal application and is not affiliated with, endorsed by, or sponsored by any
+        connected third-party fitness platform.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

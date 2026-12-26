@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official legal documentation — Privacy Policy and Terms of Use — for ALTRA (Analysis · Load · Training · Recovery · Adaptation), a personal sports-science training load analytics application." />
+  <meta name="robots" content="index, follow" />
+  <title>ALTRA — Legal Documentation</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0c0f14;
+      --surface: #141923;
+      --surface-hover: #1a2130;
+      --border: #252f42;
+      --text: #eef2f7;
+      --text-muted: #9aa7bd;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+      --accent-border: rgba(249, 115, 22, 0.35);
+      --max-w: 840px;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-hover: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --accent: #ea580c;
+        --accent-soft: rgba(234, 88, 12, 0.08);
+        --accent-border: rgba(234, 88, 12, 0.28);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header.topbar {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1.05rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0;
+    }
+
+    nav.nav-links {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    nav.nav-links a {
+      color: var(--text-muted);
+    }
+
+    nav.nav-links a:hover,
+    nav.nav-links a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav.nav-links a[aria-current="page"] {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 1.5rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .lead {
+      margin: 0 0 2.25rem;
+      color: var(--text-muted);
+      font-size: 1.04rem;
+      max-width: 68ch;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent-border);
+      background: var(--surface-hover);
+      text-decoration: none;
+    }
+
+    .card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.22rem;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0 0 1.25rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .card-cta {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .principles {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 1.5rem 1.75rem;
+    }
+
+    .principles h2 {
+      margin: 0 0 1rem;
+      font-size: 1.1rem;
+    }
+
+    .principles ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      color: var(--text-muted);
+    }
+
+    .principles li {
+      margin-bottom: 0.55rem;
+    }
+
+    .principles li:last-child {
+      margin-bottom: 0;
+    }
+
+    .principles strong {
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.87rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .disclaimer {
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ALTRA</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html" aria-current="page">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Legal &amp; Compliance</span>
+    <h1>ALTRA Legal Documentation</h1>
+    <p class="subtitle">Analysis · Load · Training · Recovery · Adaptation</p>
+    <p class="lead">
+      <strong>ALTRA</strong> is an independent, personal sports-science training load analytics web application
+      developed by Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>).
+      It enables an individual athlete to review personal workout history, compute deterministic training load and
+      readiness indicators (such as TRIMP, CTL, ATL, TSB, and ACWR), and organize personal structured workout plans
+      using user-authorized data from connected third-party fitness platforms (such as Strava and Health Service Kit APIs).
+    </p>
+
+    <section class="cards" aria-label="Legal documents">
+      <a class="card" href="./privacy.html">
+        <div>
+          <h2>Privacy Policy</h2>
+          <p>
+            Details the exact fitness data scopes accessed, how data is stored in a private self-hosted database,
+            retention limits, non-medical boundaries, OAuth revocation, and deletion procedures.
+          </p>
+        </div>
+        <span class="card-cta">Read Privacy Policy &rarr;</span>
+      </a>
+
+      <a class="card" href="./terms.html">
+        <div>
+          <h2>Terms of Use (User Agreement)</h2>
+          <p>
+            Establishes terms for personal, non-commercial use, the strict non-medical disclaimer, third-party OAuth
+            consent rules, intellectual property, and limitation of liability.
+          </p>
+        </div>
+        <span class="card-cta">Read Terms of Use &rarr;</span>
+      </a>
+    </section>
+
+    <section class="principles" aria-label="Core privacy and operational commitments">
+      <h2>Core Commitments</h2>
+      <ul>
+        <li><strong>Personal &amp; Self-Hosted:</strong> Fitness records are stored strictly in the user&rsquo;s private self-hosted PostgreSQL database—never sold, rented, or shared with advertisers.</li>
+        <li><strong>Minimal Authorized Scopes:</strong> Access is limited solely to the specific workout, distance/elevation, calorie, historical activity (up to 1 year), and personal workout schedule scopes explicitly authorized by the user via OAuth 2.0.</li>
+        <li><strong>Deterministic &amp; Not Medical Advice:</strong> All baseline analytics run on deterministic sports-science formulas for general fitness insight only; ALTRA is not a medical device and performs no clinical diagnosis.</li>
+        <li><strong>Zero Trackers:</strong> These legal pages and the ALTRA analytics interface operate without third-party advertising trackers or behavioral analytics scripts.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <span>Developer: Felipe Grellmann (<a href="https://github.com/FelipeGrellmannSouza">@FelipeGrellmannSouza</a>)</span>
+        <span>Effective Date: December 26, 2026</span>
+        <span>Contact: <a href="https://github.com/FelipeGrellmannSouza/altra-legal/issues">GitHub Issues</a></span>
+      </div>
+      <p class="disclaimer">
+        All third-party platform names, APIs, and trademarks referenced in this documentation remain the property of
+        their respective owners. ALTRA is an independent personal application and is not affiliated with, endorsed by,
+        or sponsored by any connected third-party fitness platform.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
